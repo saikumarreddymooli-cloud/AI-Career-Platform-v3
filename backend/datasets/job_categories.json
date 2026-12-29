@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Software Development",
+    "description": "Programming languages, web, backend, frontend and application engineering.",
+    "role_count": 61
+  },
+  {
+    "name": "Cybersecurity",
+    "description": "Security operations, offensive security, defence, forensics, governance and research.",
+    "role_count": 232
+  },
+  {
+    "name": "Data Analytics & Business Intelligence",
+    "description": "Data analysis, reporting, BI, data engineering and advanced analytics.",
+    "role_count": 164
+  },
+  {
+    "name": "Cloud Computing",
+    "description": "Cloud infrastructure, architecture, operations and cloud-native services.",
+    "role_count": 22
+  },
+  {
+    "name": "DevOps & Platform Engineering",
+    "description": "Automation, CI/CD, containers, reliability and platform engineering.",
+    "role_count": 23
+  },
+  {
+    "name": "IT Infrastructure & Support",
+    "description": "Systems administration, technical support and enterprise infrastructure.",
+    "role_count": 21
+  },
+  {
+    "name": "Networking",
+    "description": "Network engineering, operations, connectivity and telecommunications.",
+    "role_count": 15
+  },
+  {
+    "name": "Software Testing & QA",
+    "description": "Manual testing, test automation, quality engineering and SDET.",
+    "role_count": 19
+  },
+  {
+    "name": "AI & Machine Learning",
+    "description": "Artificial intelligence, machine learning, generative AI and applied research.",
+    "role_count": 15
+  },
+  {
+    "name": "Database Management",
+    "description": "Database development, administration, performance and data modelling.",
+    "role_count": 12
+  },
+  {
+    "name": "Mobile Development",
+    "description": "Android, iOS, cross-platform and mobile platform engineering.",
+    "role_count": 6
+  },
+  {
+    "name": "Embedded Systems & IoT",
+    "description": "Embedded software, firmware, hardware-connected and industrial systems.",
+    "role_count": 10
+  },
+  {
+    "name": "Enterprise Applications",
+    "description": "SAP, Salesforce, ServiceNow, ERP and enterprise platforms.",
+    "role_count": 14
+  },
+  {
+    "name": "Blockchain & Web3",
+    "description": "Blockchain, smart contracts, decentralised applications and Web3.",
+    "role_count": 5
+  },
+  {
+    "name": "Game Development",
+    "description": "Game programming, engines, gameplay and graphics.",
+    "role_count": 5
+  },
+  {
+    "name": "Product, Project & Agile",
+    "description": "Technical product, project delivery, business analysis and agile leadership.",
+    "role_count": 11
+  }
+]

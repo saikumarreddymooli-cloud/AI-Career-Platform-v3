@@ -1,0 +1,6199 @@
+[
+  {
+    "role": "Software Engineer",
+    "category": "Software Development",
+    "required_skills": [
+      "Python",
+      "Java",
+      "SQL",
+      "Git",
+      "REST API"
+    ]
+  },
+  {
+    "role": "Software Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Python",
+      "Java",
+      "SQL",
+      "Git",
+      "REST API"
+    ]
+  },
+  {
+    "role": "Application Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Python",
+      "Java",
+      "SQL",
+      "Git",
+      "REST API"
+    ]
+  },
+  {
+    "role": "Backend Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Python",
+      "Java",
+      "SQL",
+      "Git",
+      "REST API"
+    ]
+  },
+  {
+    "role": "Frontend Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Git",
+      "REST API"
+    ]
+  },
+  {
+    "role": "Full-Stack Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Programming",
+      "Git",
+      "OOP",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Web Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Git",
+      "REST API"
+    ]
+  },
+  {
+    "role": "Mobile App Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "JavaScript",
+      "Git",
+      "API Development"
+    ]
+  },
+  {
+    "role": "Android Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "JavaScript",
+      "Git",
+      "API Development"
+    ]
+  },
+  {
+    "role": "iOS Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "JavaScript",
+      "Git",
+      "API Development"
+    ]
+  },
+  {
+    "role": "Desktop Application Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Python",
+      "Java",
+      "SQL",
+      "Git",
+      "REST API"
+    ]
+  },
+  {
+    "role": "Game Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "C++",
+      "C#",
+      "Unity",
+      "Git"
+    ]
+  },
+  {
+    "role": "Embedded Software Engineer",
+    "category": "Software Development",
+    "required_skills": [
+      "C",
+      "C++",
+      "Embedded Systems",
+      "Linux"
+    ]
+  },
+  {
+    "role": "Systems Programmer",
+    "category": "Software Development",
+    "required_skills": [
+      "Programming",
+      "Git",
+      "OOP",
+      "SQL"
+    ]
+  },
+  {
+    "role": "API Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Python",
+      "Java",
+      "SQL",
+      "Git",
+      "REST API"
+    ]
+  },
+  {
+    "role": "Microservices Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Python",
+      "Java",
+      "SQL",
+      "Git",
+      "REST API"
+    ]
+  },
+  {
+    "role": "Enterprise Application Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "SQL",
+      "API Development",
+      "Project Management"
+    ]
+  },
+  {
+    "role": "Firmware Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "C",
+      "C++",
+      "Embedded Systems",
+      "Linux"
+    ]
+  },
+  {
+    "role": "Software Architect",
+    "category": "Software Development",
+    "required_skills": [
+      "Python",
+      "Java",
+      "SQL",
+      "Git",
+      "REST API"
+    ]
+  },
+  {
+    "role": "Python Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "Git",
+      "REST API"
+    ]
+  },
+  {
+    "role": "Java Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Java",
+      "SQL",
+      "Git",
+      "OOP"
+    ]
+  },
+  {
+    "role": "C Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "C++",
+      "C",
+      "Git",
+      "OOP"
+    ]
+  },
+  {
+    "role": "C++ Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "C++",
+      "C",
+      "Git",
+      "OOP"
+    ]
+  },
+  {
+    "role": "C# Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Programming",
+      "Git",
+      "OOP",
+      "SQL"
+    ]
+  },
+  {
+    "role": "JavaScript Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Java",
+      "SQL",
+      "Git",
+      "OOP"
+    ]
+  },
+  {
+    "role": "TypeScript Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Git",
+      "REST API"
+    ]
+  },
+  {
+    "role": "Go Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Programming",
+      "Git",
+      "OOP",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Rust Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Programming",
+      "Git",
+      "OOP",
+      "SQL"
+    ]
+  },
+  {
+    "role": "PHP Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Programming",
+      "Git",
+      "OOP",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Ruby Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Programming",
+      "Git",
+      "OOP",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Kotlin Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "JavaScript",
+      "Git",
+      "API Development"
+    ]
+  },
+  {
+    "role": "Swift Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "JavaScript",
+      "Git",
+      "API Development"
+    ]
+  },
+  {
+    "role": "Scala Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Programming",
+      "Git",
+      "OOP",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Perl Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Programming",
+      "Git",
+      "OOP",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Dart Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Programming",
+      "Git",
+      "OOP",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Solidity Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Blockchain",
+      "Smart Contracts",
+      "JavaScript"
+    ]
+  },
+  {
+    "role": "React Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Git",
+      "REST API"
+    ]
+  },
+  {
+    "role": "Angular Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Git",
+      "REST API"
+    ]
+  },
+  {
+    "role": "Vue.js Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Git",
+      "REST API"
+    ]
+  },
+  {
+    "role": "Next.js Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Programming",
+      "Git",
+      "OOP",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Node.js Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Programming",
+      "Git",
+      "OOP",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Express.js Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Programming",
+      "Git",
+      "OOP",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Django Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Programming",
+      "Git",
+      "OOP",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Flask Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Programming",
+      "Git",
+      "OOP",
+      "SQL"
+    ]
+  },
+  {
+    "role": "FastAPI Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Python",
+      "Java",
+      "SQL",
+      "Git",
+      "REST API"
+    ]
+  },
+  {
+    "role": "Spring Boot Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Programming",
+      "Git",
+      "OOP",
+      "SQL"
+    ]
+  },
+  {
+    "role": "ASP.NET Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Programming",
+      "Git",
+      "OOP",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Laravel Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Programming",
+      "Git",
+      "OOP",
+      "SQL"
+    ]
+  },
+  {
+    "role": "WordPress Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Programming",
+      "Git",
+      "OOP",
+      "SQL"
+    ]
+  },
+  {
+    "role": "GraphQL Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Programming",
+      "Git",
+      "OOP",
+      "SQL"
+    ]
+  },
+  {
+    "role": "API Integration Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Python",
+      "Java",
+      "SQL",
+      "Git",
+      "REST API"
+    ]
+  },
+  {
+    "role": "Web Accessibility Specialist",
+    "category": "Software Development",
+    "required_skills": [
+      "Programming",
+      "Git",
+      "OOP",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Blockchain Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Blockchain",
+      "Smart Contracts",
+      "JavaScript"
+    ]
+  },
+  {
+    "role": "Smart Contract Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Blockchain",
+      "Smart Contracts",
+      "JavaScript"
+    ]
+  },
+  {
+    "role": "Game Engine Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "C++",
+      "C#",
+      "Unity",
+      "Git"
+    ]
+  },
+  {
+    "role": "Unity Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "C++",
+      "C#",
+      "Unity",
+      "Git"
+    ]
+  },
+  {
+    "role": "Unreal Engine Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "C++",
+      "C#",
+      "Unity",
+      "Git"
+    ]
+  },
+  {
+    "role": "AR/VR Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Programming",
+      "Git",
+      "OOP",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Robotics Software Engineer",
+    "category": "Software Development",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "SDET",
+    "category": "Software Development",
+    "required_skills": [
+      "Software Testing",
+      "Git",
+      "Python",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Software Development Engineer in Test",
+    "category": "Software Development",
+    "required_skills": [
+      "Python",
+      "Java",
+      "SQL",
+      "Git",
+      "REST API"
+    ]
+  },
+  {
+    "role": "Cybersecurity Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Cybersecurity Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Information Security Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "SOC Analyst L1",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "SOC Analyst L2",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "SOC Analyst L3",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "SOC Manager",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Security Operations Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Security Monitoring Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Threat Monitoring Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "SIEM Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "SIEM Content Developer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Security Detection Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Detection and Response Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Security Operations Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Incident Triage Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Security Alert Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Threat Detection Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Security Intelligence Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "SOC Automation Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "SOAR Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Security Use Case Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Ethical Hacker",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Penetration Tester",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Senior Penetration Tester",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Web Application Penetration Tester",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Mobile Application Penetration Tester",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Network Penetration Tester",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Infrastructure Penetration Tester",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Cloud Penetration Tester",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "API Security Tester",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Wireless Penetration Tester",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Active Directory Penetration Tester",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Red Team Operator",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Red Team Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Red Team Lead",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Adversary Emulation Specialist",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Purple Team Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Security Assessment Consultant",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Vulnerability Assessment Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Vulnerability Assessment Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Penetration Testing Consultant",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "IoT Penetration Tester",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Automotive Security Tester",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Hardware Security Tester",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Application Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Application Security Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Product Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Software Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Secure Software Development Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Python",
+      "Java",
+      "SQL",
+      "Git",
+      "REST API"
+    ]
+  },
+  {
+    "role": "DevSecOps Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Security Code Reviewer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Secure Code Auditor",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Software Assurance Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Python",
+      "Java",
+      "SQL",
+      "Git",
+      "REST API"
+    ]
+  },
+  {
+    "role": "SAST Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "DAST Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Application Security Architect",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "API Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Web Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Mobile Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Secure SDLC Specialist",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Security Test Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Product Security Architect",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Network Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Network Security Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Network Security Architect",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Firewall Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "IDS/IPS Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Infrastructure Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Endpoint Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Endpoint Protection Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "EDR Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Zero Trust Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Wireless Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Network Detection and Response Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Networking",
+      "TCP/IP",
+      "Linux",
+      "Firewall"
+    ]
+  },
+  {
+    "role": "Cloud Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Cloud Security Architect",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Cloud Security Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "AWS Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Azure Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Google Cloud Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Cloud Security Consultant",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Cloud Security Operations Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Cloud Incident Response Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Cloud Threat Detection Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Cloud Identity Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Container Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Kubernetes Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "CSPM Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "CIEM Specialist",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Cloud Compliance Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cloud Computing",
+      "Linux",
+      "Networking",
+      "Docker",
+      "IAM"
+    ]
+  },
+  {
+    "role": "Digital Forensics Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Digital Forensics Investigator",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Computer Forensics Examiner",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Mobile Device Forensics Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Network Forensics Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Memory Forensics Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Disk Forensics Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Digital Evidence Examiner",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Incident Response Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Incident Response Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Incident Response Consultant",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Cyber Incident Investigator",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "DFIR Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "DFIR Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Major Incident Response Specialist",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Malware Incident Responder",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Cybercrime Investigator",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Digital Forensics Researcher",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Malware Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Malware Researcher",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Malware Reverse Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Reverse Engineering Specialist",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Software Reverse Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Python",
+      "Java",
+      "SQL",
+      "Git",
+      "REST API"
+    ]
+  },
+  {
+    "role": "Binary Analysis Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Threat Researcher",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Threat Intelligence Researcher",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Cyber Threat Research Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Exploit Researcher",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Vulnerability Researcher",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Security Research Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Firmware Reverse Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "C",
+      "C++",
+      "Embedded Systems",
+      "Linux"
+    ]
+  },
+  {
+    "role": "Malware Detection Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Antivirus Research Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Binary Exploitation Researcher",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Cyber Threat Intelligence Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Threat Intelligence Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Threat Intelligence Manager",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Threat Hunter",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Senior Threat Hunter",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Strategic Threat Intelligence Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Tactical Threat Intelligence Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Operational Threat Intelligence Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "OSINT Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Dark Web Intelligence Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Threat Hunting Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "GRC Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Cybersecurity GRC Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Information Security Manager",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Information Security Officer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Information Security Auditor",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "IT Security Auditor",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Cybersecurity Risk Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Cybersecurity Risk Manager",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Security Compliance Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Security Compliance Manager",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "ISO 27001 Consultant",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "ISO 27001 Auditor",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Third-Party Risk Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Vendor Security Risk Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Security Control Assessor",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Security Assurance Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Cybersecurity Policy Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Security Audit Manager",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Information Assurance Specialist",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Security Architect",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Enterprise Security Architect",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Principal Security Architect",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Security Engineering Manager",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Director of Information Security",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Chief Information Security Officer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Head of Security Operations",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Security Programme Manager",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Security Technical Lead",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "IAM Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "IAM Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "IAM Architect",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Identity Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "PAM Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "IGA Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Active Directory Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Authentication Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "PKI Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Secrets Management Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Security Automation Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Security Platform Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Security Tooling Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Security Telemetry Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Security Logging Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Security Configuration Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Security Hardening Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Security Validation Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Security Analytics Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Vulnerability Management Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Vulnerability Management Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Exposure Management Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Attack Surface Management Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Patch Security Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Fuzz Testing Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Security QA Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Security Test Automation Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Email Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "DDoS Protection Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "DNS Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Data Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Data Security Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Data Security Architect",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "DLP Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Data Privacy Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Database Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Cryptography Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Cryptography Researcher",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Security Awareness Specialist",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Cybersecurity Trainer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "OT Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "ICS Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "SCADA Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "IoT Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Embedded Systems Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Firmware Security Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Hardware Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Automotive Cybersecurity Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Medical Device Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Exploit Developer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Kernel Security Researcher",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Browser Security Researcher",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Protocol Security Researcher",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Offensive Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Security Solutions Consultant",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Cybersecurity Advisory Consultant",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Banking Security Analyst",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Payment Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "PCI DSS Specialist",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "AI Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "AI Red Team Specialist",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "LLM Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Adversarial Machine Learning Researcher",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Statistics",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Post-Quantum Cryptography Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Blockchain Security Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Smart Contract Security Auditor",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Web3 Security Researcher",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Cybersecurity Resilience Engineer",
+    "category": "Cybersecurity",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Junior Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Senior Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Business Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Operations Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Financial Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Marketing Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Sales Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Product Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Customer Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "HR Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Healthcare Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Retail Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Risk Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Fraud Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Supply Chain Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "E-commerce Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Customer Experience Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Web Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Digital Analytics Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Business Intelligence Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Business Intelligence Developer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "BI Engineer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "BI Consultant",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "BI Reporting Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "BI Solutions Architect",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Power BI Developer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Tableau Developer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Looker Developer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Reporting Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "MIS Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "MIS Executive",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Dashboard Developer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Data Visualization Specialist",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Data Scientist",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Statistics",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Junior Data Scientist",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Statistics",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Senior Data Scientist",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Statistics",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Applied Data Scientist",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Statistics",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Decision Scientist",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Statistics",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Quantitative Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Statistical Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Predictive Analytics Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Prescriptive Analytics Specialist",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Research Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Business Analytics Scientist",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Data Engineer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "ETL",
+      "Data Warehousing",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "role": "Junior Data Engineer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "ETL",
+      "Data Warehousing",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "role": "Senior Data Engineer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "ETL",
+      "Data Warehousing",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "role": "Big Data Engineer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "ETL",
+      "Data Warehousing",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "role": "Cloud Data Engineer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "ETL",
+      "Data Warehousing",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "role": "Analytics Engineer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "ETL Developer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "ETL",
+      "Data Warehousing",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "role": "ELT Developer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "ETL",
+      "Data Warehousing",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "role": "Data Integration Engineer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Data Pipeline Engineer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "ETL",
+      "Data Warehousing",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "role": "Data Warehouse Engineer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "ETL",
+      "Data Warehousing",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "role": "Data Platform Engineer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "ETL",
+      "Data Warehousing",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "role": "Streaming Data Engineer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "ETL",
+      "Data Warehousing",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "role": "Data Migration Engineer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Database Engineer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Database Management",
+      "Data Modeling"
+    ]
+  },
+  {
+    "role": "Data Solutions Architect",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "DataOps Engineer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "ETL",
+      "Data Warehousing",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "role": "Data Reliability Engineer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "SQL Developer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Database Management",
+      "Data Modeling"
+    ]
+  },
+  {
+    "role": "Database Developer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Database Management",
+      "Data Modeling"
+    ]
+  },
+  {
+    "role": "Database Administrator",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Database Management",
+      "Data Modeling"
+    ]
+  },
+  {
+    "role": "Database Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Database Management",
+      "Data Modeling"
+    ]
+  },
+  {
+    "role": "Data Quality Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Database Performance Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Database Management",
+      "Data Modeling"
+    ]
+  },
+  {
+    "role": "Oracle Database Developer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Database Management",
+      "Data Modeling"
+    ]
+  },
+  {
+    "role": "MySQL Database Administrator",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Database Management",
+      "Data Modeling"
+    ]
+  },
+  {
+    "role": "PostgreSQL Database Administrator",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Database Management",
+      "Data Modeling"
+    ]
+  },
+  {
+    "role": "SQL Server Developer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "MongoDB Database Administrator",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Database Management",
+      "Data Modeling"
+    ]
+  },
+  {
+    "role": "Data Modelling Specialist",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Financial Planning and Analysis Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Investment Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Banking Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Credit Risk Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Market Risk Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Revenue Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Pricing Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Cost Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Business Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Business Systems Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Strategy Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Performance Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Decision Support Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Product Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Product Analytics Specialist",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Growth Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Marketing Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Digital Marketing Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "SEO Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Customer Insights Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Customer Behaviour Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Customer Segmentation Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "CRM Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "API Development",
+      "Project Management"
+    ]
+  },
+  {
+    "role": "Customer Retention Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Conversion Rate Optimization Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Advertising Analytics Specialist",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Operations Research Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Supply Chain Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Logistics Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Inventory Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Procurement Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Manufacturing Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Quality Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Clinical Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Pharmaceutical Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Insurance Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Telecommunications Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Energy Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Transportation Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Geospatial Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Data Governance Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Data Steward",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Metadata Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Data Catalog Specialist",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Data Privacy Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Data Compliance Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Data Validation Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Data Integrity Specialist",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Data Lineage Specialist",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Machine Learning Engineer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Statistics",
+      "SQL"
+    ]
+  },
+  {
+    "role": "AI Engineer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Statistics",
+      "SQL"
+    ]
+  },
+  {
+    "role": "NLP Data Scientist",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Statistics",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Computer Vision Data Scientist",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Statistics",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Deep Learning Engineer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Statistics",
+      "SQL"
+    ]
+  },
+  {
+    "role": "MLOps Engineer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Statistics",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Forecasting Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Statistics",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Time Series Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Experimentation Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "A/B Testing Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Excel Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Advanced Excel Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Excel VBA Developer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Spreadsheet Modelling Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Reporting Executive",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "MIS Reporting Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Data Reporting Specialist",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Excel Automation Specialist",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Hadoop Developer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "ETL",
+      "Data Warehousing",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "role": "Spark Developer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "ETL",
+      "Data Warehousing",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "role": "Spark Data Engineer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "ETL",
+      "Data Warehousing",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "role": "Databricks Engineer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "ETL",
+      "Data Warehousing",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "role": "Snowflake Developer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "ETL",
+      "Data Warehousing",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "role": "Snowflake Data Engineer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "ETL",
+      "Data Warehousing",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "role": "BigQuery Developer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "ETL",
+      "Data Warehousing",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "role": "Cloud Analytics Engineer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Real-Time Analytics Engineer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Research Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Biostatistician",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Econometrician",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Economic Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Survey Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Public Policy Data Analyst",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Analytics Consultant",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Data Analytics Manager",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Business Intelligence Manager",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "Head of Analytics",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Director of Data Analytics",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Chief Data Officer",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Data Strategy Consultant",
+    "category": "Data Analytics & Business Intelligence",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Cloud Engineer",
+    "category": "Cloud Computing",
+    "required_skills": [
+      "Cloud Computing",
+      "Linux",
+      "Networking",
+      "Docker",
+      "IAM"
+    ]
+  },
+  {
+    "role": "Cloud Architect",
+    "category": "Cloud Computing",
+    "required_skills": [
+      "Cloud Computing",
+      "Linux",
+      "Networking",
+      "Docker",
+      "IAM"
+    ]
+  },
+  {
+    "role": "Cloud Administrator",
+    "category": "Cloud Computing",
+    "required_skills": [
+      "Cloud Computing",
+      "Linux",
+      "Networking",
+      "Docker",
+      "IAM"
+    ]
+  },
+  {
+    "role": "AWS Engineer",
+    "category": "Cloud Computing",
+    "required_skills": [
+      "Cloud Computing",
+      "Linux",
+      "Networking",
+      "Docker",
+      "IAM"
+    ]
+  },
+  {
+    "role": "Azure Engineer",
+    "category": "Cloud Computing",
+    "required_skills": [
+      "Cloud Computing",
+      "Linux",
+      "Networking",
+      "Docker",
+      "IAM"
+    ]
+  },
+  {
+    "role": "Google Cloud Engineer",
+    "category": "Cloud Computing",
+    "required_skills": [
+      "Cloud Computing",
+      "Linux",
+      "Networking",
+      "Docker",
+      "IAM"
+    ]
+  },
+  {
+    "role": "Cloud Developer",
+    "category": "Cloud Computing",
+    "required_skills": [
+      "Cloud Computing",
+      "Linux",
+      "Networking",
+      "Docker",
+      "IAM"
+    ]
+  },
+  {
+    "role": "Cloud Network Engineer",
+    "category": "Cloud Computing",
+    "required_skills": [
+      "Cloud Computing",
+      "Linux",
+      "Networking",
+      "Docker",
+      "IAM"
+    ]
+  },
+  {
+    "role": "Cloud Operations Engineer",
+    "category": "Cloud Computing",
+    "required_skills": [
+      "Cloud Computing",
+      "Linux",
+      "Networking",
+      "Docker",
+      "IAM"
+    ]
+  },
+  {
+    "role": "Cloud Migration Engineer",
+    "category": "Cloud Computing",
+    "required_skills": [
+      "Cloud Computing",
+      "Linux",
+      "Networking",
+      "Docker",
+      "IAM"
+    ]
+  },
+  {
+    "role": "Serverless Application Developer",
+    "category": "Cloud Computing",
+    "required_skills": [
+      "Cloud Computing",
+      "Linux",
+      "Networking",
+      "Docker",
+      "IAM"
+    ]
+  },
+  {
+    "role": "Cloud FinOps Engineer",
+    "category": "Cloud Computing",
+    "required_skills": [
+      "Cloud Computing",
+      "Linux",
+      "Networking",
+      "Docker",
+      "IAM"
+    ]
+  },
+  {
+    "role": "AWS Solutions Architect",
+    "category": "Cloud Computing",
+    "required_skills": [
+      "Cloud Computing",
+      "Linux",
+      "Networking",
+      "Docker",
+      "IAM"
+    ]
+  },
+  {
+    "role": "Azure Solutions Architect",
+    "category": "Cloud Computing",
+    "required_skills": [
+      "Cloud Computing",
+      "Linux",
+      "Networking",
+      "Docker",
+      "IAM"
+    ]
+  },
+  {
+    "role": "Google Cloud Architect",
+    "category": "Cloud Computing",
+    "required_skills": [
+      "Cloud Computing",
+      "Linux",
+      "Networking",
+      "Docker",
+      "IAM"
+    ]
+  },
+  {
+    "role": "Cloud Support Engineer",
+    "category": "Cloud Computing",
+    "required_skills": [
+      "Cloud Computing",
+      "Linux",
+      "Networking",
+      "Docker",
+      "IAM"
+    ]
+  },
+  {
+    "role": "Cloud Reliability Engineer",
+    "category": "Cloud Computing",
+    "required_skills": [
+      "Cloud Computing",
+      "Linux",
+      "Networking",
+      "Docker",
+      "IAM"
+    ]
+  },
+  {
+    "role": "Cloud Infrastructure Engineer",
+    "category": "Cloud Computing",
+    "required_skills": [
+      "Cloud Computing",
+      "Linux",
+      "Networking",
+      "Docker",
+      "IAM"
+    ]
+  },
+  {
+    "role": "Cloud Automation Engineer",
+    "category": "Cloud Computing",
+    "required_skills": [
+      "Cloud Computing",
+      "Linux",
+      "Networking",
+      "Docker",
+      "IAM"
+    ]
+  },
+  {
+    "role": "Cloud Consultant",
+    "category": "Cloud Computing",
+    "required_skills": [
+      "Cloud Computing",
+      "Linux",
+      "Networking",
+      "Docker",
+      "IAM"
+    ]
+  },
+  {
+    "role": "Cloud Database Engineer",
+    "category": "Cloud Computing",
+    "required_skills": [
+      "Cloud Computing",
+      "Linux",
+      "Networking",
+      "Docker",
+      "IAM"
+    ]
+  },
+  {
+    "role": "Cloud Platform Engineer",
+    "category": "Cloud Computing",
+    "required_skills": [
+      "Cloud Computing",
+      "Linux",
+      "Networking",
+      "Docker",
+      "IAM"
+    ]
+  },
+  {
+    "role": "DevOps Engineer",
+    "category": "DevOps & Platform Engineering",
+    "required_skills": [
+      "Linux",
+      "Git",
+      "Docker",
+      "CI/CD",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "role": "Site Reliability Engineer",
+    "category": "DevOps & Platform Engineering",
+    "required_skills": [
+      "Linux",
+      "Git",
+      "Docker",
+      "CI/CD",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "role": "Platform Engineer",
+    "category": "DevOps & Platform Engineering",
+    "required_skills": [
+      "Linux",
+      "Git",
+      "Docker",
+      "CI/CD",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "role": "Build and Release Engineer",
+    "category": "DevOps & Platform Engineering",
+    "required_skills": [
+      "Linux",
+      "Git",
+      "Docker",
+      "CI/CD",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "role": "CI/CD Engineer",
+    "category": "DevOps & Platform Engineering",
+    "required_skills": [
+      "Linux",
+      "Git",
+      "Docker",
+      "CI/CD",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "role": "Infrastructure Automation Engineer",
+    "category": "DevOps & Platform Engineering",
+    "required_skills": [
+      "Linux",
+      "Git",
+      "Docker",
+      "CI/CD",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "role": "Infrastructure Engineer",
+    "category": "DevOps & Platform Engineering",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Configuration Management Engineer",
+    "category": "DevOps & Platform Engineering",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Kubernetes Engineer",
+    "category": "DevOps & Platform Engineering",
+    "required_skills": [
+      "Linux",
+      "Git",
+      "Docker",
+      "CI/CD",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "role": "Container Platform Engineer",
+    "category": "DevOps & Platform Engineering",
+    "required_skills": [
+      "Linux",
+      "Git",
+      "Docker",
+      "CI/CD",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "role": "Observability Engineer",
+    "category": "DevOps & Platform Engineering",
+    "required_skills": [
+      "Linux",
+      "Git",
+      "Docker",
+      "CI/CD",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "role": "Production Engineer",
+    "category": "DevOps & Platform Engineering",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Systems Automation Engineer",
+    "category": "DevOps & Platform Engineering",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "GitOps Engineer",
+    "category": "DevOps & Platform Engineering",
+    "required_skills": [
+      "Linux",
+      "Git",
+      "Docker",
+      "CI/CD",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "role": "Reliability Engineer",
+    "category": "DevOps & Platform Engineering",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Release Manager",
+    "category": "DevOps & Platform Engineering",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Build Engineer",
+    "category": "DevOps & Platform Engineering",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "DevOps Architect",
+    "category": "DevOps & Platform Engineering",
+    "required_skills": [
+      "Linux",
+      "Git",
+      "Docker",
+      "CI/CD",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "role": "Platform Security Engineer",
+    "category": "DevOps & Platform Engineering",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Developer Experience Engineer",
+    "category": "DevOps & Platform Engineering",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Infrastructure as Code Engineer",
+    "category": "DevOps & Platform Engineering",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Jenkins Engineer",
+    "category": "DevOps & Platform Engineering",
+    "required_skills": [
+      "Linux",
+      "Git",
+      "Docker",
+      "CI/CD",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "role": "Automation Engineer",
+    "category": "DevOps & Platform Engineering",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Linux System Administrator",
+    "category": "IT Infrastructure & Support",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Windows System Administrator",
+    "category": "IT Infrastructure & Support",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Systems Engineer",
+    "category": "IT Infrastructure & Support",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "IT Infrastructure Engineer",
+    "category": "IT Infrastructure & Support",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "IT Support Engineer",
+    "category": "IT Infrastructure & Support",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Desktop Support Engineer",
+    "category": "IT Infrastructure & Support",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Technical Support Engineer",
+    "category": "IT Infrastructure & Support",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Application Support Engineer",
+    "category": "IT Infrastructure & Support",
+    "required_skills": [
+      "Python",
+      "Java",
+      "SQL",
+      "Git",
+      "REST API"
+    ]
+  },
+  {
+    "role": "Production Support Engineer",
+    "category": "IT Infrastructure & Support",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "IT Operations Engineer",
+    "category": "IT Infrastructure & Support",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "IT Administrator",
+    "category": "IT Infrastructure & Support",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Virtualization Engineer",
+    "category": "IT Infrastructure & Support",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Storage Engineer",
+    "category": "IT Infrastructure & Support",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Backup and Recovery Engineer",
+    "category": "IT Infrastructure & Support",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "System Support Analyst",
+    "category": "IT Infrastructure & Support",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Service Desk Analyst",
+    "category": "IT Infrastructure & Support",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "IT Service Manager",
+    "category": "IT Infrastructure & Support",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Endpoint Administrator",
+    "category": "IT Infrastructure & Support",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Windows Engineer",
+    "category": "IT Infrastructure & Support",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Linux Engineer",
+    "category": "IT Infrastructure & Support",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Enterprise Systems Administrator",
+    "category": "IT Infrastructure & Support",
+    "required_skills": [
+      "SQL",
+      "API Development",
+      "Project Management"
+    ]
+  },
+  {
+    "role": "Network Engineer",
+    "category": "Networking",
+    "required_skills": [
+      "Networking",
+      "TCP/IP",
+      "Linux",
+      "Firewall"
+    ]
+  },
+  {
+    "role": "Network Administrator",
+    "category": "Networking",
+    "required_skills": [
+      "Networking",
+      "TCP/IP",
+      "Linux",
+      "Firewall"
+    ]
+  },
+  {
+    "role": "Network Architect",
+    "category": "Networking",
+    "required_skills": [
+      "Networking",
+      "TCP/IP",
+      "Linux",
+      "Firewall"
+    ]
+  },
+  {
+    "role": "Wireless Network Engineer",
+    "category": "Networking",
+    "required_skills": [
+      "Networking",
+      "TCP/IP",
+      "Linux",
+      "Firewall"
+    ]
+  },
+  {
+    "role": "NOC Engineer",
+    "category": "Networking",
+    "required_skills": [
+      "Networking",
+      "TCP/IP",
+      "Linux",
+      "Firewall"
+    ]
+  },
+  {
+    "role": "Network Automation Engineer",
+    "category": "Networking",
+    "required_skills": [
+      "Networking",
+      "TCP/IP",
+      "Linux",
+      "Firewall"
+    ]
+  },
+  {
+    "role": "Telecommunications Engineer",
+    "category": "Networking",
+    "required_skills": [
+      "Networking",
+      "TCP/IP",
+      "Linux",
+      "Firewall"
+    ]
+  },
+  {
+    "role": "Network Operations Analyst",
+    "category": "Networking",
+    "required_skills": [
+      "Networking",
+      "TCP/IP",
+      "Linux",
+      "Firewall"
+    ]
+  },
+  {
+    "role": "Routing and Switching Engineer",
+    "category": "Networking",
+    "required_skills": [
+      "Networking",
+      "TCP/IP",
+      "Linux",
+      "Firewall"
+    ]
+  },
+  {
+    "role": "SD-WAN Engineer",
+    "category": "Networking",
+    "required_skills": [
+      "Networking",
+      "TCP/IP",
+      "Linux",
+      "Firewall"
+    ]
+  },
+  {
+    "role": "Data Center Network Engineer",
+    "category": "Networking",
+    "required_skills": [
+      "Networking",
+      "TCP/IP",
+      "Linux",
+      "Firewall"
+    ]
+  },
+  {
+    "role": "VoIP Engineer",
+    "category": "Networking",
+    "required_skills": [
+      "Networking",
+      "TCP/IP",
+      "Linux",
+      "Firewall"
+    ]
+  },
+  {
+    "role": "Network Consultant",
+    "category": "Networking",
+    "required_skills": [
+      "Networking",
+      "TCP/IP",
+      "Linux",
+      "Firewall"
+    ]
+  },
+  {
+    "role": "Network Performance Engineer",
+    "category": "Networking",
+    "required_skills": [
+      "Networking",
+      "TCP/IP",
+      "Linux",
+      "Firewall"
+    ]
+  },
+  {
+    "role": "Network Reliability Engineer",
+    "category": "Networking",
+    "required_skills": [
+      "Networking",
+      "TCP/IP",
+      "Linux",
+      "Firewall"
+    ]
+  },
+  {
+    "role": "QA Engineer",
+    "category": "Software Testing & QA",
+    "required_skills": [
+      "Software Testing",
+      "Git",
+      "Python",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Software Test Engineer",
+    "category": "Software Testing & QA",
+    "required_skills": [
+      "Software Testing",
+      "Git",
+      "Python",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Manual Tester",
+    "category": "Software Testing & QA",
+    "required_skills": [
+      "Software Testing",
+      "Git",
+      "Python",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Automation Tester",
+    "category": "Software Testing & QA",
+    "required_skills": [
+      "Software Testing",
+      "Git",
+      "Python",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Test Automation Engineer",
+    "category": "Software Testing & QA",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Selenium Automation Engineer",
+    "category": "Software Testing & QA",
+    "required_skills": [
+      "Software Testing",
+      "Git",
+      "Python",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Performance Test Engineer",
+    "category": "Software Testing & QA",
+    "required_skills": [
+      "Software Testing",
+      "Git",
+      "Python",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Load Testing Engineer",
+    "category": "Software Testing & QA",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "API Test Engineer",
+    "category": "Software Testing & QA",
+    "required_skills": [
+      "Software Testing",
+      "Git",
+      "Python",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Mobile QA Engineer",
+    "category": "Software Testing & QA",
+    "required_skills": [
+      "Software Testing",
+      "Git",
+      "Python",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Quality Assurance Analyst",
+    "category": "Software Testing & QA",
+    "required_skills": [
+      "Software Testing",
+      "Git",
+      "Python",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Test Lead",
+    "category": "Software Testing & QA",
+    "required_skills": [
+      "Software Testing",
+      "Git",
+      "Python",
+      "SQL"
+    ]
+  },
+  {
+    "role": "QA Manager",
+    "category": "Software Testing & QA",
+    "required_skills": [
+      "Software Testing",
+      "Git",
+      "Python",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Accessibility Tester",
+    "category": "Software Testing & QA",
+    "required_skills": [
+      "Software Testing",
+      "Git",
+      "Python",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Regression Test Engineer",
+    "category": "Software Testing & QA",
+    "required_skills": [
+      "Software Testing",
+      "Git",
+      "Python",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Integration Test Engineer",
+    "category": "Software Testing & QA",
+    "required_skills": [
+      "Software Testing",
+      "Git",
+      "Python",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Test Architect",
+    "category": "Software Testing & QA",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Playwright Automation Engineer",
+    "category": "Software Testing & QA",
+    "required_skills": [
+      "Software Testing",
+      "Git",
+      "Python",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Cypress Automation Engineer",
+    "category": "Software Testing & QA",
+    "required_skills": [
+      "Software Testing",
+      "Git",
+      "Python",
+      "SQL"
+    ]
+  },
+  {
+    "role": "NLP Engineer",
+    "category": "AI & Machine Learning",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Statistics",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Computer Vision Engineer",
+    "category": "AI & Machine Learning",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Statistics",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Generative AI Engineer",
+    "category": "AI & Machine Learning",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Statistics",
+      "SQL"
+    ]
+  },
+  {
+    "role": "LLM Engineer",
+    "category": "AI & Machine Learning",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Statistics",
+      "SQL"
+    ]
+  },
+  {
+    "role": "AI Research Scientist",
+    "category": "AI & Machine Learning",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Statistics",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Applied Scientist",
+    "category": "AI & Machine Learning",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Statistics",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Recommendation Systems Engineer",
+    "category": "AI & Machine Learning",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Statistics",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Prompt Engineer",
+    "category": "AI & Machine Learning",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "AI Platform Engineer",
+    "category": "AI & Machine Learning",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Statistics",
+      "SQL"
+    ]
+  },
+  {
+    "role": "AI Solutions Architect",
+    "category": "AI & Machine Learning",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Statistics",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Robotics AI Engineer",
+    "category": "AI & Machine Learning",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Speech Recognition Engineer",
+    "category": "AI & Machine Learning",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "AI Data Scientist",
+    "category": "AI & Machine Learning",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Statistics",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Model Evaluation Engineer",
+    "category": "AI & Machine Learning",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "AI Product Engineer",
+    "category": "AI & Machine Learning",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Statistics",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Oracle DBA",
+    "category": "Database Management",
+    "required_skills": [
+      "SQL",
+      "Database Management",
+      "Data Modeling"
+    ]
+  },
+  {
+    "role": "MySQL DBA",
+    "category": "Database Management",
+    "required_skills": [
+      "SQL",
+      "Database Management",
+      "Data Modeling"
+    ]
+  },
+  {
+    "role": "PostgreSQL DBA",
+    "category": "Database Management",
+    "required_skills": [
+      "SQL",
+      "Database Management",
+      "Data Modeling"
+    ]
+  },
+  {
+    "role": "SQL Server DBA",
+    "category": "Database Management",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "MongoDB DBA",
+    "category": "Database Management",
+    "required_skills": [
+      "SQL",
+      "Database Management",
+      "Data Modeling"
+    ]
+  },
+  {
+    "role": "Database Architect",
+    "category": "Database Management",
+    "required_skills": [
+      "SQL",
+      "Database Management",
+      "Data Modeling"
+    ]
+  },
+  {
+    "role": "Database Performance Engineer",
+    "category": "Database Management",
+    "required_skills": [
+      "SQL",
+      "Database Management",
+      "Data Modeling"
+    ]
+  },
+  {
+    "role": "Database Reliability Engineer",
+    "category": "Database Management",
+    "required_skills": [
+      "SQL",
+      "Database Management",
+      "Data Modeling"
+    ]
+  },
+  {
+    "role": "Database Migration Engineer",
+    "category": "Database Management",
+    "required_skills": [
+      "SQL",
+      "Database Management",
+      "Data Modeling"
+    ]
+  },
+  {
+    "role": "Data Modeller",
+    "category": "Database Management",
+    "required_skills": [
+      "SQL",
+      "Database Management",
+      "Data Modeling"
+    ]
+  },
+  {
+    "role": "NoSQL Engineer",
+    "category": "Database Management",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Redis Engineer",
+    "category": "Database Management",
+    "required_skills": [
+      "SQL",
+      "Database Management",
+      "Data Modeling"
+    ]
+  },
+  {
+    "role": "Flutter Developer",
+    "category": "Mobile Development",
+    "required_skills": [
+      "JavaScript",
+      "Git",
+      "API Development"
+    ]
+  },
+  {
+    "role": "React Native Developer",
+    "category": "Mobile Development",
+    "required_skills": [
+      "JavaScript",
+      "Git",
+      "API Development"
+    ]
+  },
+  {
+    "role": "Mobile Software Engineer",
+    "category": "Mobile Development",
+    "required_skills": [
+      "JavaScript",
+      "Git",
+      "API Development"
+    ]
+  },
+  {
+    "role": "Mobile UI Engineer",
+    "category": "Mobile Development",
+    "required_skills": [
+      "JavaScript",
+      "Git",
+      "API Development"
+    ]
+  },
+  {
+    "role": "Mobile Platform Engineer",
+    "category": "Mobile Development",
+    "required_skills": [
+      "Linux",
+      "Git",
+      "Docker",
+      "CI/CD",
+      "Cloud Computing"
+    ]
+  },
+  {
+    "role": "Mobile Application Architect",
+    "category": "Mobile Development",
+    "required_skills": [
+      "JavaScript",
+      "Git",
+      "API Development"
+    ]
+  },
+  {
+    "role": "Embedded Systems Engineer",
+    "category": "Embedded Systems & IoT",
+    "required_skills": [
+      "C",
+      "C++",
+      "Embedded Systems",
+      "Linux"
+    ]
+  },
+  {
+    "role": "Firmware Engineer",
+    "category": "Embedded Systems & IoT",
+    "required_skills": [
+      "C",
+      "C++",
+      "Embedded Systems",
+      "Linux"
+    ]
+  },
+  {
+    "role": "IoT Engineer",
+    "category": "Embedded Systems & IoT",
+    "required_skills": [
+      "C",
+      "C++",
+      "Embedded Systems",
+      "Linux"
+    ]
+  },
+  {
+    "role": "IoT Solutions Architect",
+    "category": "Embedded Systems & IoT",
+    "required_skills": [
+      "C",
+      "C++",
+      "Embedded Systems",
+      "Linux"
+    ]
+  },
+  {
+    "role": "Automotive Software Engineer",
+    "category": "Embedded Systems & IoT",
+    "required_skills": [
+      "C",
+      "C++",
+      "Embedded Systems",
+      "Linux"
+    ]
+  },
+  {
+    "role": "RTOS Engineer",
+    "category": "Embedded Systems & IoT",
+    "required_skills": [
+      "C",
+      "C++",
+      "Embedded Systems",
+      "Linux"
+    ]
+  },
+  {
+    "role": "Device Driver Developer",
+    "category": "Embedded Systems & IoT",
+    "required_skills": [
+      "C",
+      "C++",
+      "Embedded Systems",
+      "Linux"
+    ]
+  },
+  {
+    "role": "Industrial IoT Engineer",
+    "category": "Embedded Systems & IoT",
+    "required_skills": [
+      "C",
+      "C++",
+      "Embedded Systems",
+      "Linux"
+    ]
+  },
+  {
+    "role": "Edge Computing Engineer",
+    "category": "Embedded Systems & IoT",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Embedded Linux Engineer",
+    "category": "Embedded Systems & IoT",
+    "required_skills": [
+      "C",
+      "C++",
+      "Embedded Systems",
+      "Linux"
+    ]
+  },
+  {
+    "role": "SAP Consultant",
+    "category": "Enterprise Applications",
+    "required_skills": [
+      "SQL",
+      "API Development",
+      "Project Management"
+    ]
+  },
+  {
+    "role": "SAP ABAP Developer",
+    "category": "Enterprise Applications",
+    "required_skills": [
+      "SQL",
+      "API Development",
+      "Project Management"
+    ]
+  },
+  {
+    "role": "SAP Basis Administrator",
+    "category": "Enterprise Applications",
+    "required_skills": [
+      "SQL",
+      "API Development",
+      "Project Management"
+    ]
+  },
+  {
+    "role": "Salesforce Developer",
+    "category": "Enterprise Applications",
+    "required_skills": [
+      "SQL",
+      "API Development",
+      "Project Management"
+    ]
+  },
+  {
+    "role": "Salesforce Administrator",
+    "category": "Enterprise Applications",
+    "required_skills": [
+      "SQL",
+      "API Development",
+      "Project Management"
+    ]
+  },
+  {
+    "role": "Salesforce Consultant",
+    "category": "Enterprise Applications",
+    "required_skills": [
+      "SQL",
+      "API Development",
+      "Project Management"
+    ]
+  },
+  {
+    "role": "ServiceNow Developer",
+    "category": "Enterprise Applications",
+    "required_skills": [
+      "SQL",
+      "API Development",
+      "Project Management"
+    ]
+  },
+  {
+    "role": "ServiceNow Administrator",
+    "category": "Enterprise Applications",
+    "required_skills": [
+      "SQL",
+      "API Development",
+      "Project Management"
+    ]
+  },
+  {
+    "role": "Dynamics 365 Developer",
+    "category": "Enterprise Applications",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "ERP Consultant",
+    "category": "Enterprise Applications",
+    "required_skills": [
+      "SQL",
+      "API Development",
+      "Project Management"
+    ]
+  },
+  {
+    "role": "CRM Developer",
+    "category": "Enterprise Applications",
+    "required_skills": [
+      "SQL",
+      "API Development",
+      "Project Management"
+    ]
+  },
+  {
+    "role": "Workday Consultant",
+    "category": "Enterprise Applications",
+    "required_skills": [
+      "SQL",
+      "API Development",
+      "Project Management"
+    ]
+  },
+  {
+    "role": "Oracle Applications Developer",
+    "category": "Enterprise Applications",
+    "required_skills": [
+      "Python",
+      "Java",
+      "SQL",
+      "Git",
+      "REST API"
+    ]
+  },
+  {
+    "role": "Enterprise Applications Architect",
+    "category": "Enterprise Applications",
+    "required_skills": [
+      "SQL",
+      "API Development",
+      "Project Management"
+    ]
+  },
+  {
+    "role": "Smart Contract Auditor",
+    "category": "Blockchain & Web3",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Web3 Developer",
+    "category": "Blockchain & Web3",
+    "required_skills": [
+      "Blockchain",
+      "Smart Contracts",
+      "JavaScript"
+    ]
+  },
+  {
+    "role": "Cryptocurrency Security Analyst",
+    "category": "Blockchain & Web3",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Decentralized Application Developer",
+    "category": "Blockchain & Web3",
+    "required_skills": [
+      "Python",
+      "Java",
+      "SQL",
+      "Git",
+      "REST API"
+    ]
+  },
+  {
+    "role": "Blockchain Solutions Architect",
+    "category": "Blockchain & Web3",
+    "required_skills": [
+      "Blockchain",
+      "Smart Contracts",
+      "JavaScript"
+    ]
+  },
+  {
+    "role": "Gameplay Programmer",
+    "category": "Game Development",
+    "required_skills": [
+      "C++",
+      "C#",
+      "Unity",
+      "Git"
+    ]
+  },
+  {
+    "role": "Game Tools Engineer",
+    "category": "Game Development",
+    "required_skills": [
+      "C++",
+      "C#",
+      "Unity",
+      "Git"
+    ]
+  },
+  {
+    "role": "Game AI Engineer",
+    "category": "Game Development",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Statistics",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Graphics Programmer",
+    "category": "Game Development",
+    "required_skills": [
+      "Cybersecurity",
+      "Networking",
+      "Linux",
+      "Security Fundamentals"
+    ]
+  },
+  {
+    "role": "Game QA Tester",
+    "category": "Game Development",
+    "required_skills": [
+      "Software Testing",
+      "Git",
+      "Python",
+      "SQL"
+    ]
+  },
+  {
+    "role": "Technical Product Manager",
+    "category": "Product, Project & Agile",
+    "required_skills": [
+      "Agile",
+      "Scrum",
+      "Project Management",
+      "Communication"
+    ]
+  },
+  {
+    "role": "Product Manager",
+    "category": "Product, Project & Agile",
+    "required_skills": [
+      "Agile",
+      "Scrum",
+      "Project Management",
+      "Communication"
+    ]
+  },
+  {
+    "role": "Project Manager",
+    "category": "Product, Project & Agile",
+    "required_skills": [
+      "Agile",
+      "Scrum",
+      "Project Management",
+      "Communication"
+    ]
+  },
+  {
+    "role": "Technical Project Manager",
+    "category": "Product, Project & Agile",
+    "required_skills": [
+      "Agile",
+      "Scrum",
+      "Project Management",
+      "Communication"
+    ]
+  },
+  {
+    "role": "Scrum Master",
+    "category": "Product, Project & Agile",
+    "required_skills": [
+      "Agile",
+      "Scrum",
+      "Project Management",
+      "Communication"
+    ]
+  },
+  {
+    "role": "Agile Coach",
+    "category": "Product, Project & Agile",
+    "required_skills": [
+      "Agile",
+      "Scrum",
+      "Project Management",
+      "Communication"
+    ]
+  },
+  {
+    "role": "Technical Business Analyst",
+    "category": "Product, Project & Agile",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Statistics",
+      "Power BI"
+    ]
+  },
+  {
+    "role": "IT Programme Manager",
+    "category": "Product, Project & Agile",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Product Operations Analyst",
+    "category": "Product, Project & Agile",
+    "required_skills": [
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "role": "Delivery Manager",
+    "category": "Product, Project & Agile",
+    "required_skills": [
+      "Agile",
+      "Scrum",
+      "Project Management",
+      "Communication"
+    ]
+  },
+  {
+    "role": "Technical Program Manager",
+    "category": "Product, Project & Agile",
+    "required_skills": [
+      "Agile",
+      "Scrum",
+      "Project Management",
+      "Communication"
+    ]
+  }
+]

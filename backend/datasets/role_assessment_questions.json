@@ -1,0 +1,1358 @@
+{
+  "version": "1.0",
+  "description": "Curated category-level role assessment question banks. Role tests combine relevant skill-bank questions, category questions, and general fundamentals to reach ten questions.",
+  "categories": {
+    "cybersecurity": [
+      {
+        "question": "What is the primary purpose of a SIEM platform?",
+        "options": [
+          "Centralize and correlate security events",
+          "Compile source code",
+          "Replace endpoint backups",
+          "Manage payroll records"
+        ],
+        "answer": "Centralize and correlate security events"
+      },
+      {
+        "question": "What should a penetration tester do before testing a system?",
+        "options": [
+          "Confirm written authorization and scope",
+          "Scan any public target without permission",
+          "Disable the client's monitoring",
+          "Publish discovered credentials"
+        ],
+        "answer": "Confirm written authorization and scope"
+      },
+      {
+        "question": "Which action is most appropriate after confirming a serious security incident?",
+        "options": [
+          "Follow the incident response process and preserve evidence",
+          "Delete logs to reduce noise",
+          "Share evidence publicly",
+          "Ignore the alert until the next day"
+        ],
+        "answer": "Follow the incident response process and preserve evidence"
+      },
+      {
+        "question": "What does multi-factor authentication require?",
+        "options": [
+          "Two or more different authentication factor types",
+          "Two passwords of the same type only",
+          "A username without a password",
+          "A longer session timeout"
+        ],
+        "answer": "Two or more different authentication factor types"
+      },
+      {
+        "question": "Which practice helps reduce SQL injection risk?",
+        "options": [
+          "Parameterized queries",
+          "Building SQL by concatenating untrusted input",
+          "Disabling database logs",
+          "Using longer table names"
+        ],
+        "answer": "Parameterized queries"
+      },
+      {
+        "question": "What is the purpose of vulnerability prioritization?",
+        "options": [
+          "Rank remediation using risk and context",
+          "Treat every finding as equally urgent",
+          "Hide all low-severity findings",
+          "Replace patch management"
+        ],
+        "answer": "Rank remediation using risk and context"
+      },
+      {
+        "question": "Which log source is especially useful for investigating suspicious endpoint process activity?",
+        "options": [
+          "Endpoint telemetry",
+          "Printer paper inventory",
+          "Marketing calendar",
+          "Office seating chart"
+        ],
+        "answer": "Endpoint telemetry"
+      },
+      {
+        "question": "What does the principle of least privilege reduce?",
+        "options": [
+          "Unnecessary access and potential impact",
+          "The need for account monitoring",
+          "The need for authentication",
+          "All software defects"
+        ],
+        "answer": "Unnecessary access and potential impact"
+      },
+      {
+        "question": "Why should forensic evidence be hashed and documented?",
+        "options": [
+          "To help verify integrity and maintain traceability",
+          "To make evidence editable",
+          "To remove the need for authorization",
+          "To guarantee a particular legal outcome"
+        ],
+        "answer": "To help verify integrity and maintain traceability"
+      },
+      {
+        "question": "What is a useful first step when triaging a suspicious email?",
+        "options": [
+          "Inspect sender, links, attachments, and reporting context safely",
+          "Open every attachment on a production machine",
+          "Forward it to all staff",
+          "Reply with account credentials"
+        ],
+        "answer": "Inspect sender, links, attachments, and reporting context safely"
+      }
+    ],
+    "software development": [
+      {
+        "question": "What is the main purpose of a function in a program?",
+        "options": [
+          "Encapsulate reusable behavior",
+          "Store every program variable permanently",
+          "Replace all data structures",
+          "Automatically encrypt network traffic"
+        ],
+        "answer": "Encapsulate reusable behavior"
+      },
+      {
+        "question": "What does an API define?",
+        "options": [
+          "A contract for software components to communicate",
+          "A physical server rack layout",
+          "A database backup schedule only",
+          "A programming language's color theme"
+        ],
+        "answer": "A contract for software components to communicate"
+      },
+      {
+        "question": "Why use unit tests?",
+        "options": [
+          "Check small units of behavior in isolation",
+          "Prove an entire system has no bugs",
+          "Replace all integration tests",
+          "Automatically write user requirements"
+        ],
+        "answer": "Check small units of behavior in isolation"
+      },
+      {
+        "question": "What is a pull request commonly used for?",
+        "options": [
+          "Review proposed code changes before merging",
+          "Delete the entire repository",
+          "Replace automated testing",
+          "Store production passwords"
+        ],
+        "answer": "Review proposed code changes before merging"
+      },
+      {
+        "question": "What does object-oriented encapsulation aim to do?",
+        "options": [
+          "Bundle state and behavior while controlling access",
+          "Make every variable globally accessible",
+          "Remove all methods from classes",
+          "Convert source code into database rows"
+        ],
+        "answer": "Bundle state and behavior while controlling access"
+      },
+      {
+        "question": "What is a common purpose of a package manager?",
+        "options": [
+          "Install and manage project dependencies",
+          "Design application logos",
+          "Monitor physical office access",
+          "Replace version control"
+        ],
+        "answer": "Install and manage project dependencies"
+      },
+      {
+        "question": "What is a regression bug?",
+        "options": [
+          "A change causes previously working behavior to fail",
+          "A feature is documented clearly",
+          "A build is stored in version control",
+          "A test passes consistently"
+        ],
+        "answer": "A change causes previously working behavior to fail"
+      },
+      {
+        "question": "Why separate application logic into modules?",
+        "options": [
+          "Improve organization, reuse, and maintainability",
+          "Guarantee the app needs no tests",
+          "Prevent all runtime errors",
+          "Avoid naming functions"
+        ],
+        "answer": "Improve organization, reuse, and maintainability"
+      },
+      {
+        "question": "What is the purpose of input validation?",
+        "options": [
+          "Reject or handle data that violates expected rules",
+          "Make every input valid automatically",
+          "Replace authorization checks",
+          "Remove the need for error handling"
+        ],
+        "answer": "Reject or handle data that violates expected rules"
+      },
+      {
+        "question": "What does semantic versioning commonly communicate?",
+        "options": [
+          "The nature of changes across major, minor, and patch versions",
+          "The developer's typing speed",
+          "The number of database tables",
+          "The physical size of the server"
+        ],
+        "answer": "The nature of changes across major, minor, and patch versions"
+      }
+    ],
+    "Data Analytics & Business Intelligence": [
+      {
+        "question": "What is the main purpose of data cleaning?",
+        "options": [
+          "Remove errors, duplicates, and inconsistencies before analysis",
+          "Make charts more colorful",
+          "Increase file size",
+          "Hide missing values"
+        ],
+        "answer": "Remove errors, duplicates, and inconsistencies before analysis"
+      },
+      {
+        "question": "Which SQL clause filters rows before grouping?",
+        "options": [
+          "WHERE",
+          "HAVING",
+          "ORDER BY",
+          "GROUP BY"
+        ],
+        "answer": "WHERE"
+      },
+      {
+        "question": "When should HAVING be used in SQL?",
+        "options": [
+          "To filter grouped results after aggregation",
+          "To rename columns",
+          "To sort raw rows",
+          "To join tables"
+        ],
+        "answer": "To filter grouped results after aggregation"
+      },
+      {
+        "question": "What does a primary key guarantee?",
+        "options": [
+          "A unique, non-null identifier for each row",
+          "Rows are sorted",
+          "Every value is numeric",
+          "The table has no foreign keys"
+        ],
+        "answer": "A unique, non-null identifier for each row"
+      },
+      {
+        "question": "Which chart is generally best for showing a trend over time?",
+        "options": [
+          "Line chart",
+          "Pie chart",
+          "Treemap",
+          "Word cloud"
+        ],
+        "answer": "Line chart"
+      },
+      {
+        "question": "What does a dashboard KPI represent?",
+        "options": [
+          "A measurable indicator tied to a business objective",
+          "A database password",
+          "A chart color",
+          "A file format"
+        ],
+        "answer": "A measurable indicator tied to a business objective"
+      },
+      {
+        "question": "Why use a train/test split in predictive analytics?",
+        "options": [
+          "To evaluate performance on data not used for training",
+          "To remove all outliers",
+          "To increase the number of features",
+          "To sort the dataset"
+        ],
+        "answer": "To evaluate performance on data not used for training"
+      },
+      {
+        "question": "What is the purpose of a data warehouse?",
+        "options": [
+          "To integrate historical data for reporting and analysis",
+          "To run operating systems",
+          "To host source code",
+          "To replace every transactional database"
+        ],
+        "answer": "To integrate historical data for reporting and analysis"
+      }
+    ],
+    "Cloud Computing": [
+      {
+        "question": "What is the primary benefit of cloud elasticity?",
+        "options": [
+          "Resources can scale up or down with demand",
+          "Data is always public",
+          "Servers never fail",
+          "Applications need no security"
+        ],
+        "answer": "Resources can scale up or down with demand"
+      },
+      {
+        "question": "Which cloud service model provides virtual machines and networking?",
+        "options": [
+          "Infrastructure as a Service (IaaS)",
+          "SaaS",
+          "FaaS only",
+          "DaaS"
+        ],
+        "answer": "Infrastructure as a Service (IaaS)"
+      },
+      {
+        "question": "What is an availability zone?",
+        "options": [
+          "An isolated location within a cloud region",
+          "A billing account",
+          "A type of database query",
+          "A user permission"
+        ],
+        "answer": "An isolated location within a cloud region"
+      },
+      {
+        "question": "Why use object storage?",
+        "options": [
+          "To store durable, scalable unstructured data",
+          "To execute SQL joins",
+          "To replace CPU scheduling",
+          "To store only passwords"
+        ],
+        "answer": "To store durable, scalable unstructured data"
+      },
+      {
+        "question": "What does least-privilege IAM mean?",
+        "options": [
+          "Grant only permissions required for a task",
+          "Give every user administrator access",
+          "Share one root account",
+          "Disable identity checks"
+        ],
+        "answer": "Grant only permissions required for a task"
+      },
+      {
+        "question": "What is the purpose of a load balancer?",
+        "options": [
+          "Distribute incoming traffic across multiple targets",
+          "Encrypt files at rest only",
+          "Compile application code",
+          "Create database indexes"
+        ],
+        "answer": "Distribute incoming traffic across multiple targets"
+      },
+      {
+        "question": "What is cloud shared responsibility?",
+        "options": [
+          "Provider and customer have distinct security responsibilities",
+          "Provider handles every customer configuration",
+          "Customer owns all physical data centers",
+          "Security is optional"
+        ],
+        "answer": "Provider and customer have distinct security responsibilities"
+      },
+      {
+        "question": "Why deploy resources across multiple zones?",
+        "options": [
+          "To improve availability if one zone has an outage",
+          "To avoid monitoring",
+          "To eliminate backups",
+          "To guarantee zero latency"
+        ],
+        "answer": "To improve availability if one zone has an outage"
+      }
+    ],
+    "DevOps & Platform Engineering": [
+      {
+        "question": "What is the main goal of CI?",
+        "options": [
+          "Integrate and validate code changes frequently",
+          "Deploy manually once a year",
+          "Avoid automated tests",
+          "Store production passwords in code"
+        ],
+        "answer": "Integrate and validate code changes frequently"
+      },
+      {
+        "question": "What does CD commonly automate?",
+        "options": [
+          "Delivery or deployment of validated software changes",
+          "Only source-code formatting",
+          "Physical server repairs",
+          "User password resets"
+        ],
+        "answer": "Delivery or deployment of validated software changes"
+      },
+      {
+        "question": "What is infrastructure as code?",
+        "options": [
+          "Managing infrastructure through version-controlled configuration",
+          "Drawing network diagrams only",
+          "Manually clicking every console setting",
+          "Writing application documentation"
+        ],
+        "answer": "Managing infrastructure through version-controlled configuration"
+      },
+      {
+        "question": "Why use containers?",
+        "options": [
+          "Package an application with its dependencies consistently",
+          "Replace all monitoring",
+          "Guarantee unlimited CPU",
+          "Remove the need for operating systems"
+        ],
+        "answer": "Package an application with its dependencies consistently"
+      },
+      {
+        "question": "What is the purpose of a Kubernetes Deployment?",
+        "options": [
+          "Maintain the desired number of application pod replicas",
+          "Store source code",
+          "Manage DNS registration only",
+          "Create cloud invoices"
+        ],
+        "answer": "Maintain the desired number of application pod replicas"
+      },
+      {
+        "question": "What is a rollback in deployment?",
+        "options": [
+          "Returning to a previously known working release",
+          "Deleting all backups",
+          "Increasing traffic blindly",
+          "Changing a database password"
+        ],
+        "answer": "Returning to a previously known working release"
+      },
+      {
+        "question": "Why should CI pipelines use secrets management?",
+        "options": [
+          "To protect credentials and avoid hardcoding them",
+          "To make logs public",
+          "To bypass access control",
+          "To store secrets in source control"
+        ],
+        "answer": "To protect credentials and avoid hardcoding them"
+      },
+      {
+        "question": "What does observability combine?",
+        "options": [
+          "Logs, metrics, and traces to understand system behavior",
+          "Only screenshots",
+          "Only source code",
+          "Only deployment dates"
+        ],
+        "answer": "Logs, metrics, and traces to understand system behavior"
+      }
+    ],
+    "IT Infrastructure & Support": [
+      {
+        "question": "What does DNS do?",
+        "options": [
+          "Translates domain names into network addresses",
+          "Encrypts hard drives",
+          "Assigns CPU processes",
+          "Compiles applications"
+        ],
+        "answer": "Translates domain names into network addresses"
+      },
+      {
+        "question": "What is the purpose of DHCP?",
+        "options": [
+          "Automatically assigns network configuration to clients",
+          "Resolves domain names",
+          "Filters email spam",
+          "Creates database backups"
+        ],
+        "answer": "Automatically assigns network configuration to clients"
+      },
+      {
+        "question": "Which Windows tool is commonly used to inspect running processes and resource use?",
+        "options": [
+          "Task Manager",
+          "Registry Editor only",
+          "Disk Cleanup",
+          "Notepad"
+        ],
+        "answer": "Task Manager"
+      },
+      {
+        "question": "What is a restore point used for?",
+        "options": [
+          "Returning system configuration to an earlier state",
+          "Increasing RAM",
+          "Recovering every deleted file",
+          "Changing a MAC address"
+        ],
+        "answer": "Returning system configuration to an earlier state"
+      },
+      {
+        "question": "What is the first useful step when diagnosing a reported issue?",
+        "options": [
+          "Gather symptoms, scope, and recent changes",
+          "Reinstall the OS immediately",
+          "Disable all security controls",
+          "Replace hardware without checks"
+        ],
+        "answer": "Gather symptoms, scope, and recent changes"
+      },
+      {
+        "question": "Why maintain an asset inventory?",
+        "options": [
+          "To track devices, ownership, configuration, and lifecycle",
+          "To store user passwords",
+          "To replace patching",
+          "To avoid audits"
+        ],
+        "answer": "To track devices, ownership, configuration, and lifecycle"
+      },
+      {
+        "question": "What does endpoint patch management address?",
+        "options": [
+          "Applying updates that fix defects and security vulnerabilities",
+          "Creating user accounts only",
+          "Changing monitor brightness",
+          "Compressing files"
+        ],
+        "answer": "Applying updates that fix defects and security vulnerabilities"
+      },
+      {
+        "question": "What is a service-level agreement (SLA)?",
+        "options": [
+          "A documented commitment for service performance or support",
+          "A programming language",
+          "A disk partition",
+          "A network cable standard"
+        ],
+        "answer": "A documented commitment for service performance or support"
+      }
+    ],
+    "Networking": [
+      {
+        "question": "What does a subnet mask identify?",
+        "options": [
+          "The network and host portions of an IP address",
+          "A device password",
+          "A DNS record type",
+          "A Wi-Fi encryption key"
+        ],
+        "answer": "The network and host portions of an IP address"
+      },
+      {
+        "question": "Which protocol provides reliable, ordered delivery?",
+        "options": [
+          "TCP",
+          "UDP",
+          "ICMP",
+          "ARP"
+        ],
+        "answer": "TCP"
+      },
+      {
+        "question": "What is the purpose of a default gateway?",
+        "options": [
+          "Forward traffic destined for other networks",
+          "Assign hostnames",
+          "Store browser cookies",
+          "Encrypt local files"
+        ],
+        "answer": "Forward traffic destined for other networks"
+      },
+      {
+        "question": "Which device primarily forwards packets between IP networks?",
+        "options": [
+          "Router",
+          "Hub",
+          "Repeater",
+          "Patch panel"
+        ],
+        "answer": "Router"
+      },
+      {
+        "question": "What does DNS resolve?",
+        "options": [
+          "Hostnames to IP addresses",
+          "MAC addresses to passwords",
+          "Ports to users",
+          "Files to processes"
+        ],
+        "answer": "Hostnames to IP addresses"
+      },
+      {
+        "question": "What is the purpose of VLANs?",
+        "options": [
+          "Logically segment a switched network",
+          "Increase monitor resolution",
+          "Replace routing protocols",
+          "Encrypt application data"
+        ],
+        "answer": "Logically segment a switched network"
+      },
+      {
+        "question": "What does a firewall do?",
+        "options": [
+          "Allows or blocks traffic according to security rules",
+          "Assigns IP addresses automatically",
+          "Stores backups",
+          "Compiles network software"
+        ],
+        "answer": "Allows or blocks traffic according to security rules"
+      },
+      {
+        "question": "Which command is commonly used to test reachability with ICMP echo?",
+        "options": [
+          "ping",
+          "mkdir",
+          "grep",
+          "chmod"
+        ],
+        "answer": "ping"
+      }
+    ],
+    "Software Testing & QA": [
+      {
+        "question": "What is the purpose of unit testing?",
+        "options": [
+          "Test a small component in isolation",
+          "Test the entire production network",
+          "Measure user satisfaction only",
+          "Replace code review"
+        ],
+        "answer": "Test a small component in isolation"
+      },
+      {
+        "question": "What is regression testing?",
+        "options": [
+          "Check that changes have not broken existing behavior",
+          "Test only new hardware",
+          "Verify internet speed",
+          "Delete old test cases"
+        ],
+        "answer": "Check that changes have not broken existing behavior"
+      },
+      {
+        "question": "What is a test case?",
+        "options": [
+          "A defined set of inputs, steps, and expected results",
+          "A production database",
+          "A source-control branch",
+          "A deployment server"
+        ],
+        "answer": "A defined set of inputs, steps, and expected results"
+      },
+      {
+        "question": "What does boundary-value analysis focus on?",
+        "options": [
+          "Values at and around input limits",
+          "Only random values",
+          "Only UI colors",
+          "Only database backups"
+        ],
+        "answer": "Values at and around input limits"
+      },
+      {
+        "question": "What is the purpose of integration testing?",
+        "options": [
+          "Verify that connected components work together",
+          "Test a function in isolation only",
+          "Measure typing speed",
+          "Check source-code formatting"
+        ],
+        "answer": "Verify that connected components work together"
+      },
+      {
+        "question": "What is a severity rating in defect management?",
+        "options": [
+          "The impact of a defect on the system or user",
+          "The developer's job title",
+          "The date of release",
+          "The number of test files"
+        ],
+        "answer": "The impact of a defect on the system or user"
+      },
+      {
+        "question": "What is the main benefit of automated tests in CI?",
+        "options": [
+          "Provide repeatable feedback on every code change",
+          "Guarantee bug-free software",
+          "Remove the need for test design",
+          "Replace monitoring"
+        ],
+        "answer": "Provide repeatable feedback on every code change"
+      },
+      {
+        "question": "What is exploratory testing?",
+        "options": [
+          "Learning the product while designing and executing tests",
+          "Running only fixed scripts",
+          "Testing without observing results",
+          "Testing only database backups"
+        ],
+        "answer": "Learning the product while designing and executing tests"
+      }
+    ],
+    "AI & Machine Learning": [
+      {
+        "question": "What is supervised learning?",
+        "options": [
+          "Learning from labeled training examples",
+          "Learning without any data",
+          "Hardcoding every output",
+          "Grouping data without features"
+        ],
+        "answer": "Learning from labeled training examples"
+      },
+      {
+        "question": "What is overfitting?",
+        "options": [
+          "A model learns training details and generalizes poorly",
+          "A model is too small to train",
+          "A dataset has no labels",
+          "A model uses a GPU"
+        ],
+        "answer": "A model learns training details and generalizes poorly"
+      },
+      {
+        "question": "Why split data into training and test sets?",
+        "options": [
+          "To estimate performance on unseen data",
+          "To remove all labels",
+          "To guarantee perfect accuracy",
+          "To convert images to text"
+        ],
+        "answer": "To estimate performance on unseen data"
+      },
+      {
+        "question": "What does a classification model predict?",
+        "options": [
+          "A discrete class or category",
+          "Only a continuous measurement",
+          "A database schema",
+          "A network route"
+        ],
+        "answer": "A discrete class or category"
+      },
+      {
+        "question": "What is precision in classification?",
+        "options": [
+          "The fraction of predicted positives that are correct",
+          "The fraction of all negatives found",
+          "The average training time",
+          "The number of model parameters"
+        ],
+        "answer": "The fraction of predicted positives that are correct"
+      },
+      {
+        "question": "What is feature engineering?",
+        "options": [
+          "Creating or transforming input variables to help a model",
+          "Deleting the target variable",
+          "Changing the programming language",
+          "Deploying a web server"
+        ],
+        "answer": "Creating or transforming input variables to help a model"
+      },
+      {
+        "question": "What is a neural network weight?",
+        "options": [
+          "A learned parameter that influences signal strength",
+          "A label in the dataset",
+          "A file permission",
+          "A GPU temperature"
+        ],
+        "answer": "A learned parameter that influences signal strength"
+      },
+      {
+        "question": "Why normalize numeric features?",
+        "options": [
+          "To put features on comparable scales when useful for the model",
+          "To remove all missing values",
+          "To guarantee no bias",
+          "To encrypt training data"
+        ],
+        "answer": "To put features on comparable scales when useful for the model"
+      }
+    ],
+    "Database Management": [
+      {
+        "question": "What is database normalization intended to reduce?",
+        "options": [
+          "Redundant data and update anomalies",
+          "Query security",
+          "Network latency in every case",
+          "The need for backups"
+        ],
+        "answer": "Redundant data and update anomalies"
+      },
+      {
+        "question": "What does ACID consistency mean?",
+        "options": [
+          "Transactions preserve defined database rules",
+          "Every query runs instantly",
+          "Data is always duplicated",
+          "Users share one account"
+        ],
+        "answer": "Transactions preserve defined database rules"
+      },
+      {
+        "question": "What is an index used for?",
+        "options": [
+          "Speeding up data retrieval for suitable queries",
+          "Encrypting database files",
+          "Replacing primary keys",
+          "Preventing all deadlocks"
+        ],
+        "answer": "Speeding up data retrieval for suitable queries"
+      },
+      {
+        "question": "What is a foreign key?",
+        "options": [
+          "A field that references a key in another or the same table",
+          "A password for remote access",
+          "A backup copy",
+          "A stored procedure"
+        ],
+        "answer": "A field that references a key in another or the same table"
+      },
+      {
+        "question": "What is a database transaction?",
+        "options": [
+          "A logical unit of work that is committed or rolled back",
+          "A table design diagram",
+          "A database user role",
+          "A query execution plan"
+        ],
+        "answer": "A logical unit of work that is committed or rolled back"
+      },
+      {
+        "question": "What is a deadlock?",
+        "options": [
+          "Transactions wait on each other in a cycle",
+          "A database server starts successfully",
+          "A query returns no rows",
+          "An index is rebuilt"
+        ],
+        "answer": "Transactions wait on each other in a cycle"
+      },
+      {
+        "question": "Why take database backups?",
+        "options": [
+          "To recover data after loss or corruption",
+          "To improve UI layout",
+          "To replace access control",
+          "To guarantee zero downtime"
+        ],
+        "answer": "To recover data after loss or corruption"
+      },
+      {
+        "question": "What is the purpose of EXPLAIN in SQL databases?",
+        "options": [
+          "Show how the database plans to execute a query",
+          "Delete unused tables",
+          "Create user passwords",
+          "Export a CSV file"
+        ],
+        "answer": "Show how the database plans to execute a query"
+      }
+    ],
+    "Mobile Development": [
+      {
+        "question": "What is the purpose of responsive layouts in mobile apps?",
+        "options": [
+          "Adapt the interface to different screen sizes and orientations",
+          "Increase database storage",
+          "Disable accessibility",
+          "Replace app navigation"
+        ],
+        "answer": "Adapt the interface to different screen sizes and orientations"
+      },
+      {
+        "question": "What is an API commonly used for in a mobile app?",
+        "options": [
+          "Communicating with backend services",
+          "Charging the device battery",
+          "Rendering hardware pixels only",
+          "Replacing local input validation"
+        ],
+        "answer": "Communicating with backend services"
+      },
+      {
+        "question": "Why request runtime permissions?",
+        "options": [
+          "To access protected device capabilities with user consent",
+          "To bypass app-store review",
+          "To disable sandboxing",
+          "To avoid encryption"
+        ],
+        "answer": "To access protected device capabilities with user consent"
+      },
+      {
+        "question": "What is app lifecycle handling?",
+        "options": [
+          "Managing behavior as an app starts, pauses, resumes, or stops",
+          "Designing database indexes",
+          "Creating network routes",
+          "Compressing images only"
+        ],
+        "answer": "Managing behavior as an app starts, pauses, resumes, or stops"
+      },
+      {
+        "question": "What is local data persistence?",
+        "options": [
+          "Saving app data on the device between sessions",
+          "Sending all data to public servers",
+          "Clearing cache every second",
+          "Disabling offline behavior"
+        ],
+        "answer": "Saving app data on the device between sessions"
+      },
+      {
+        "question": "Why use secure storage for tokens?",
+        "options": [
+          "To reduce exposure of authentication credentials",
+          "To make tokens shareable",
+          "To store passwords in plain text",
+          "To avoid server authentication"
+        ],
+        "answer": "To reduce exposure of authentication credentials"
+      },
+      {
+        "question": "What does an emulator help developers do?",
+        "options": [
+          "Run and test an app in a simulated device environment",
+          "Publish directly to every store",
+          "Replace all physical-device testing",
+          "Generate production credentials"
+        ],
+        "answer": "Run and test an app in a simulated device environment"
+      },
+      {
+        "question": "What is accessibility in mobile UI?",
+        "options": [
+          "Designing controls usable by people with varied abilities",
+          "Using only bright colors",
+          "Removing text labels",
+          "Disabling keyboard navigation"
+        ],
+        "answer": "Designing controls usable by people with varied abilities"
+      }
+    ],
+    "Embedded Systems & IoT": [
+      {
+        "question": "What is a microcontroller?",
+        "options": [
+          "A compact computer on a chip with CPU, memory, and peripherals",
+          "A cloud database",
+          "A desktop monitor",
+          "A network firewall"
+        ],
+        "answer": "A compact computer on a chip with CPU, memory, and peripherals"
+      },
+      {
+        "question": "What is an interrupt used for?",
+        "options": [
+          "Responding to an event that needs prompt CPU attention",
+          "Increasing storage capacity",
+          "Encrypting a disk",
+          "Replacing a clock"
+        ],
+        "answer": "Responding to an event that needs prompt CPU attention"
+      },
+      {
+        "question": "What does an ADC do?",
+        "options": [
+          "Converts an analog signal into a digital value",
+          "Converts source code to machine code",
+          "Routes IP packets",
+          "Stores sensor history"
+        ],
+        "answer": "Converts an analog signal into a digital value"
+      },
+      {
+        "question": "Why are real-time systems concerned with deadlines?",
+        "options": [
+          "Correctness can depend on producing results on time",
+          "They never use memory",
+          "They cannot use sensors",
+          "They only run web browsers"
+        ],
+        "answer": "Correctness can depend on producing results on time"
+      },
+      {
+        "question": "What is a common IoT security practice?",
+        "options": [
+          "Use unique credentials and keep device firmware updated",
+          "Ship devices with shared default passwords",
+          "Expose debug ports publicly",
+          "Disable authentication"
+        ],
+        "answer": "Use unique credentials and keep device firmware updated"
+      },
+      {
+        "question": "What is a sensor used for?",
+        "options": [
+          "Measure a physical condition such as temperature or pressure",
+          "Execute SQL queries",
+          "Route network traffic",
+          "Compile firmware"
+        ],
+        "answer": "Measure a physical condition such as temperature or pressure"
+      },
+      {
+        "question": "What is PWM commonly used to control?",
+        "options": [
+          "Average power delivered to a load, such as motor speed or LED brightness",
+          "IP address allocation",
+          "Database transactions",
+          "File permissions"
+        ],
+        "answer": "Average power delivered to a load, such as motor speed or LED brightness"
+      },
+      {
+        "question": "Why use a watchdog timer?",
+        "options": [
+          "Recover when software stops responding as expected",
+          "Increase screen resolution",
+          "Replace all error handling",
+          "Store sensor calibration data"
+        ],
+        "answer": "Recover when software stops responding as expected"
+      }
+    ],
+    "Enterprise Applications": [
+      {
+        "question": "What is the purpose of an ERP system?",
+        "options": [
+          "Integrate core business processes and shared data",
+          "Manage only personal photos",
+          "Replace network routers",
+          "Compile mobile apps"
+        ],
+        "answer": "Integrate core business processes and shared data"
+      },
+      {
+        "question": "What is CRM primarily used for?",
+        "options": [
+          "Managing customer relationships, sales, and service interactions",
+          "Managing CPU scheduling",
+          "Building operating-system kernels",
+          "Encrypting disks"
+        ],
+        "answer": "Managing customer relationships, sales, and service interactions"
+      },
+      {
+        "question": "Why are enterprise systems integrated?",
+        "options": [
+          "To exchange data and coordinate processes across applications",
+          "To create duplicate records intentionally",
+          "To eliminate access control",
+          "To prevent reporting"
+        ],
+        "answer": "To exchange data and coordinate processes across applications"
+      },
+      {
+        "question": "What is role-based access control?",
+        "options": [
+          "Grant permissions based on assigned roles",
+          "Give all users identical admin rights",
+          "Share one login",
+          "Disable audit logs"
+        ],
+        "answer": "Grant permissions based on assigned roles"
+      },
+      {
+        "question": "What is a business process workflow?",
+        "options": [
+          "A defined sequence of tasks, decisions, and handoffs",
+          "A network cable layout",
+          "A programming language",
+          "A storage device"
+        ],
+        "answer": "A defined sequence of tasks, decisions, and handoffs"
+      },
+      {
+        "question": "Why test enterprise configuration changes in a non-production environment?",
+        "options": [
+          "To reduce the risk of disrupting business operations",
+          "To avoid documenting changes",
+          "To bypass approvals",
+          "To expose customer data"
+        ],
+        "answer": "To reduce the risk of disrupting business operations"
+      },
+      {
+        "question": "What is master data management?",
+        "options": [
+          "Maintaining consistent core business entities across systems",
+          "Deleting historical transactions",
+          "Managing monitor settings",
+          "Scheduling CPU threads"
+        ],
+        "answer": "Maintaining consistent core business entities across systems"
+      },
+      {
+        "question": "What is an audit trail?",
+        "options": [
+          "A record of who did what and when",
+          "A list of UI colors",
+          "A backup compression method",
+          "A network speed test"
+        ],
+        "answer": "A record of who did what and when"
+      }
+    ],
+    "Blockchain & Web3": [
+      {
+        "question": "What is a blockchain?",
+        "options": [
+          "A shared ledger maintained by a network using cryptographic linking",
+          "A single editable spreadsheet",
+          "A file compression format",
+          "A central email server"
+        ],
+        "answer": "A shared ledger maintained by a network using cryptographic linking"
+      },
+      {
+        "question": "What is a smart contract?",
+        "options": [
+          "Code deployed on a blockchain that executes according to defined rules",
+          "A legal PDF only",
+          "A password manager",
+          "A network cable"
+        ],
+        "answer": "Code deployed on a blockchain that executes according to defined rules"
+      },
+      {
+        "question": "What is a private key used for?",
+        "options": [
+          "Cryptographically authorizing actions associated with an account",
+          "Finding a public website",
+          "Compressing blocks",
+          "Creating a database index"
+        ],
+        "answer": "Cryptographically authorizing actions associated with an account"
+      },
+      {
+        "question": "What is consensus in a blockchain network?",
+        "options": [
+          "A process for nodes to agree on the ledger state",
+          "A UI design pattern",
+          "A method to sort files",
+          "A type of SQL join"
+        ],
+        "answer": "A process for nodes to agree on the ledger state"
+      },
+      {
+        "question": "Why are smart-contract audits important?",
+        "options": [
+          "To identify vulnerabilities before or after deployment",
+          "To guarantee token prices",
+          "To remove transaction fees",
+          "To replace testing"
+        ],
+        "answer": "To identify vulnerabilities before or after deployment"
+      },
+      {
+        "question": "What is a hash function used for in blockchains?",
+        "options": [
+          "Producing a fixed-size digest that helps link and verify data",
+          "Encrypting data reversibly with a key",
+          "Assigning IP addresses",
+          "Rendering 3D graphics"
+        ],
+        "answer": "Producing a fixed-size digest that helps link and verify data"
+      },
+      {
+        "question": "What is a gas fee?",
+        "options": [
+          "A transaction cost for computation or execution on a blockchain",
+          "A cloud storage quota",
+          "A device battery level",
+          "A database backup fee"
+        ],
+        "answer": "A transaction cost for computation or execution on a blockchain"
+      },
+      {
+        "question": "What is a common risk of storing private keys insecurely?",
+        "options": [
+          "Unauthorized parties may control the associated assets",
+          "The blockchain becomes faster",
+          "The key becomes public-safe",
+          "Transactions become free"
+        ],
+        "answer": "Unauthorized parties may control the associated assets"
+      }
+    ],
+    "Game Development": [
+      {
+        "question": "What is a game loop responsible for?",
+        "options": [
+          "Repeatedly processing input, updating game state, and rendering frames",
+          "Managing employee payroll",
+          "Creating database backups",
+          "Assigning IP addresses"
+        ],
+        "answer": "Repeatedly processing input, updating game state, and rendering frames"
+      },
+      {
+        "question": "What is a collision detection system used for?",
+        "options": [
+          "Determining when game objects intersect or contact",
+          "Compressing audio files",
+          "Managing cloud billing",
+          "Encrypting save files"
+        ],
+        "answer": "Determining when game objects intersect or contact"
+      },
+      {
+        "question": "Why use a physics engine?",
+        "options": [
+          "To simulate motion and physical interactions",
+          "To store player passwords",
+          "To create network certificates",
+          "To manage source control"
+        ],
+        "answer": "To simulate motion and physical interactions"
+      },
+      {
+        "question": "What is a frame rate?",
+        "options": [
+          "The number of rendered frames per second",
+          "The number of game levels",
+          "The size of a texture file",
+          "The count of player accounts"
+        ],
+        "answer": "The number of rendered frames per second"
+      },
+      {
+        "question": "What is a game asset?",
+        "options": [
+          "A resource such as a model, texture, sound, or animation",
+          "A database transaction",
+          "A network protocol",
+          "A source-code license"
+        ],
+        "answer": "A resource such as a model, texture, sound, or animation"
+      },
+      {
+        "question": "Why profile a game?",
+        "options": [
+          "To find performance bottlenecks such as CPU or GPU costs",
+          "To change its genre",
+          "To remove all physics",
+          "To avoid testing on devices"
+        ],
+        "answer": "To find performance bottlenecks such as CPU or GPU costs"
+      },
+      {
+        "question": "What is level design?",
+        "options": [
+          "Planning the layout, challenges, pacing, and flow of a game level",
+          "Designing a database schema",
+          "Managing cloud identities",
+          "Writing a network driver"
+        ],
+        "answer": "Planning the layout, challenges, pacing, and flow of a game level"
+      },
+      {
+        "question": "What is input latency?",
+        "options": [
+          "The delay between player input and the game's response",
+          "The time to install a game",
+          "The size of a save file",
+          "The number of textures"
+        ],
+        "answer": "The delay between player input and the game's response"
+      }
+    ],
+    "Product, Project & Agile": [
+      {
+        "question": "What is a product backlog?",
+        "options": [
+          "An ordered list of work that may improve the product",
+          "A list of employee passwords",
+          "A production database backup",
+          "A network topology"
+        ],
+        "answer": "An ordered list of work that may improve the product"
+      },
+      {
+        "question": "What is the purpose of a sprint review?",
+        "options": [
+          "Inspect the increment and gather stakeholder feedback",
+          "Assign annual salaries",
+          "Replace the retrospective",
+          "Approve every future requirement permanently"
+        ],
+        "answer": "Inspect the increment and gather stakeholder feedback"
+      },
+      {
+        "question": "What is a project risk?",
+        "options": [
+          "An uncertain event that could affect project objectives",
+          "A completed task",
+          "A fixed project fact",
+          "A user-interface color"
+        ],
+        "answer": "An uncertain event that could affect project objectives"
+      },
+      {
+        "question": "What is a project milestone?",
+        "options": [
+          "A significant checkpoint or event in the project",
+          "A daily stand-up question",
+          "A source-code comment",
+          "A database index"
+        ],
+        "answer": "A significant checkpoint or event in the project"
+      },
+      {
+        "question": "What is a user story intended to describe?",
+        "options": [
+          "A user need and the value expected from a capability",
+          "A detailed server log",
+          "A password policy",
+          "A test execution report"
+        ],
+        "answer": "A user need and the value expected from a capability"
+      },
+      {
+        "question": "What is the critical path?",
+        "options": [
+          "The sequence of dependent tasks that determines minimum project duration",
+          "The shortest email thread",
+          "The list of optional tasks",
+          "A product marketing slogan"
+        ],
+        "answer": "The sequence of dependent tasks that determines minimum project duration"
+      },
+      {
+        "question": "Why hold a sprint retrospective?",
+        "options": [
+          "Identify ways the team can improve its working process",
+          "Demonstrate features to customers",
+          "Estimate every future project exactly",
+          "Replace daily coordination"
+        ],
+        "answer": "Identify ways the team can improve its working process"
+      },
+      {
+        "question": "What is scope creep?",
+        "options": [
+          "Uncontrolled expansion of project requirements or deliverables",
+          "A planned release",
+          "A completed acceptance test",
+          "A risk register entry"
+        ],
+        "answer": "Uncontrolled expansion of project requirements or deliverables"
+      }
+    ]
+  }
+}
